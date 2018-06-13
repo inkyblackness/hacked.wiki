@@ -1,0 +1,14 @@
+## Startup
+
+The `hacked` application is an OpenGL based application and requires an OpenGL 3.2 compatible system.
+
+### Parameters
+The application supports command-line parameters. So, either run it from the command-line (a shell), or create a shortcut with the corresponding parameters.
+
+#### UI scaling
+The UI defaults to a scale that is suitable for a "regular" display, such as ones with a vertical resolution of 1080 pixels. Since over time displays with a high pixel density (such as "4K" displays) will become regular, the UI would become too small to be readable.
+
+To scale the UI accordingly, specify the parameter `-scale` with an argument such as `2.0`.  This parameter takes arguments in the range from `0.5` to `10.0`. For example, for a "4K" display, a typical call would be:
+```
+hacked -scale 2.0
+```
