@@ -8,6 +8,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 # Index
 ## Basic
 * [Startup](Startup) - Starting the application
+* [User Interface](UserInterface) - Details on the user interface
 * [Project](Project) - Working with the list of mods and which one to edit
 
 ## Content
