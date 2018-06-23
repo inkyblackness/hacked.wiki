@@ -8,3 +8,4 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 # Index
 * [Startup](Startup) - Starting the application
 * [Project](Project) - Working with the list of mods and which one to edit
+* [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
