@@ -37,4 +37,4 @@ As a modder, if you want to stay compatible with engines without this mod-suppor
 
 ## Why not use just one rule?
 * If you let all entries of all lists bleed through, you'll end up with extra lines from papers for instance (lines 3-5 from the example above, although only 1-2 should be visible from the mod) - and other cases
-* If you hide all entries of a "lower" resource, you lose reusability of vanilla resources (the editor would have to copy all data from a file) and probably won't be able to combine resource mods.
+* If you hide all entries of a "lower" resource, you lose reusability of vanilla resources (the editor would have to copy all data from a file) and you probably won't be able to combine resource mods.
