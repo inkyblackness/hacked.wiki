@@ -7,4 +7,4 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 
 # Index
 * [Startup](Startup) - Starting the application
-* [Mod List](ModList) - Working with the list of mods and which one to edit
+* [Project](Project) - Working with the list of mods and which one to edit
