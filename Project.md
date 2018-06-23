@@ -1,6 +1,7 @@
 The "Project" window is the first window to work with when starting up. In this window, the currently active mod is controlled, as well as the list of static reference data.
 
 The static reference data can be seen as the backdrop to the currently active mod. This may typically be the vanilla resources of the original game, which contain all the textures, texts, and other media. This data can not be modified if loaded as static data.
+It is also possible to add other (resource) mods to this list.
 
 The currently active mod is the one which allows modification, including addition and deletion.
 
