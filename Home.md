@@ -6,6 +6,13 @@ This collection of pages documents the usage of `hacked`, the graphical editor f
 Ultimately, this editor is meant to support modding the game in any way the (compatible) engine that is used supports. At the basis, this means working on fan-missions (level and message editing), but also extends to changes of resources (different textures) or even object properties (weapon/enemy stats, ...).
 
 # Index
+## Basic
 * [Startup](Startup) - Starting the application
 * [Project](Project) - Working with the list of mods and which one to edit
+
+## Content
+* [Texts](Texts) - Simple texts
+
+## Details
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
+* [Languages](Languages) - Details on internationalization in the editor & engine
