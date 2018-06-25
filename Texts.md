@@ -1,5 +1,7 @@
 Simple texts can be modified in the `Texts` window.
 
+`Clear` resets a string to an empty value. `Remove` erases the entry from the mod, possibly revealing previous values (if the engine is modding-capable).
+
 ## Info on "soft-hyphens"
 When displaying a text, there might be various entries with many question marks ('?'). If you copy the text to the clipboard, and then to a capable editor, these characters might be displayed as control characters.
 
