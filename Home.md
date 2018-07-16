@@ -14,7 +14,9 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 ## Content
 * [Texts](Texts) - Simple texts
 * [Archive](Archive) - The starting point for fan-missions
+* [Tile Map](TileMap) - Changing the map layout of levels
 
 ## Details
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
 * [Languages](Languages) - Details on internationalization in the editor & engine
+* [Glossary](Glossary) - A list of terms/phrases with their description
