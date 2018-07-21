@@ -12,9 +12,10 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 * [Project](Project) - Working with the list of mods and which one to edit
 
 ## Content
-* [Texts](Texts) - Simple texts
 * [Archive](Archive) - The starting point for fan-missions
 * [Tile Map](TileMap) - Changing the map layout of levels
+* [Level Objects](LevelObjects) - Changing level content
+* [Texts](Texts) - Simple texts
 
 ## Details
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
