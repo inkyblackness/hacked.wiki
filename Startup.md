@@ -12,3 +12,11 @@ To scale the UI accordingly, specify the parameter `-scale` with an argument suc
 ```
 hacked -scale 2.0
 ```
+
+#### Custom Font
+While the editor comes with a default font, this font might not look good with UI scaling combined. To change this, specify the following two parameters: `-fontfile` and `-fontsize`.
+At minimum, use `-fontfile` to set a dedicated fontfile (`.TTF`). The editor uses a default size for the font, you can change that as well.
+Example:
+```
+hacked -scale 2.0 -fontfile "C:\Windows\Fonts\bauhs93.ttf"
+```
