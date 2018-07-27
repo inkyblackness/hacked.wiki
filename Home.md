@@ -16,6 +16,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 * [Tile Map](TileMap) - Changing the map layout of levels
 * [Level Objects](LevelObjects) - Changing level content
 * [Texts](Texts) - Simple texts
+* [Messages](ElectronicMessages) - Electronic messages (e-mail, logs, fragments)
 
 ## Details
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
