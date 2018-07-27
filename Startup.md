@@ -4,6 +4,7 @@ The `hacked` application is an OpenGL based application and requires an OpenGL 3
 
 ### Parameters
 The application supports command-line parameters. So, either run it from the command-line (a shell), or create a shortcut with the corresponding parameters.
+> These parameters are only necessary under special circumstances. If everything is OK, you won't need them.
 
 #### UI scaling
 The UI defaults to a scale that is suitable for a "regular" display, such as ones with a vertical resolution of 1080 pixels. Since over time displays with a high pixel density (such as "4K" displays) will become regular, the UI would become too small to be readable.
