@@ -7,7 +7,7 @@ A classic engine is one which hasn't got it's main code altered *drastically*. T
 These engines, from a data-file perspective, don't differ from the original versions. They support only what the original DOS releases supported and nothing more.
 
 ### Compatible Engine
-A compatible engine is one that is based on either the [source release](https://github.com/NightDiveStudios/shockmac), such as [Shockolate](https://github.com/Interrupt/systemshock) or the "Source Port" by NDS.
+A compatible engine is one that is based on either the [source release](https://github.com/NightDiveStudios/shockmac), such as [Shockolate](https://github.com/Interrupt/systemshock), or the "Source Port" by NDS.
 
 Such engines allow modification of the engine's behaviour, as well as more complex modding support.
 
