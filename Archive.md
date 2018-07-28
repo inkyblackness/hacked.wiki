@@ -4,4 +4,4 @@ Select a level you want to include and press `Clear` to wipe (or initialize) the
 
 > A "cleared" level uses up some space on the harddrive, albeit only a few kilobytes. A "removed" level on the other hand is not present in the `archive.dat` file.
 
-The classic game engine always starts the game on level 1, so the editor indicates a missing level 1 by highlighting it in red.
+A [classic game engine](https://github.com/inkyblackness/hacked/wiki/Glossary#classic-engine) always starts the game on level 1, so the editor indicates a missing level 1 by highlighting it in red.
