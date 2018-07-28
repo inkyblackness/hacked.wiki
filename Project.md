@@ -14,6 +14,8 @@ For the most part, there are two typical scenarios:
 * Load the original resource files as static data, and work on a dedicated mod.
 * Load the original resource files as the active mod
 
+> For the time being, you'll most likely work with the original resource files as the active mod. This is because proper modding support still has to be aligned between the modern engines and the editor. And it ensures full compatibility with the classic engines.
+
 ### Dedicated mod
 In this scenario you most likely want to create only a fan-mission (or conversion), with a small selection of changed files.
 
