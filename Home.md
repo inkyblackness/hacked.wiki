@@ -13,6 +13,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 
 ## Content
 * [Archive](Archive) - The starting point for fan-missions
+* [Level Control](LevelControl) - Level selection and level-global properties
 * [Tile Map](TileMap) - Changing the map layout of levels
 * [Level Objects](LevelObjects) - Changing level content
 * [Texts](Texts) - Simple texts
