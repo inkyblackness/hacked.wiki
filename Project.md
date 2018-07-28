@@ -50,3 +50,12 @@ For example, when working with the SS:EE edition from Steam, load the `data` fol
 > Note: If you want to work with the original (DOS) version, resources may be split up between a `cdrom` and a `hd` folder.
 > If they are to be used as static data, first use the `cdrom`, then add the `hd` in order to give the HD resources preference.
 > The editor can work with only one folder for the active mod. If you want to modify the vanilla resources here, copy all the resource files into one directory (which you'll load), and then separate them again when distributing.
+
+## Save state
+The title bar of the window shows when changes are pending to be saved.
+
+When a mod-location has been determined (either by loading a mod, or manually saving the first time of a new mod), the editor auto-saves 5 seconds after the last change. This timer is reset for any change done during this time.
+
+You can see a timer going down for the last three seconds in the title bar.
+
+> You can collapse the window by `double-clicking` with the [primary mouse cursor](https://github.com/inkyblackness/hacked/wiki/Glossary#primary-mouse-button) on the title bar, to show only the title bar with this save state. `Double-click` again to restore the window.
