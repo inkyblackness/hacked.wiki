@@ -1,5 +1,16 @@
 This page collects descriptions of various terms used in the context of System Shock and HackEd.
 
+## Engines
+### Classic Engine
+A classic engine is one which hasn't got it's main code altered *drastically*. This includes the original DOS releases (both on diskette and CD-ROM), the "System Shock: Classic" (found on Steam), as well as the ["SHLINK"](https://www.systemshock.org/index.php?topic=2123.0) based engines, which also includes the first "System Shock: Enhanced Edition" that was released on Steam before it was replaced by the "Source Port".
+
+These engines, from a data-file perspective, don't differ from the original versions. They support only what the original DOS releases supported and nothing more.
+
+### Compatible Engine
+A compatible engine is one that is based on either the [source release](https://github.com/NightDiveStudios/shockmac), such as [Shockolate](https://github.com/Interrupt/systemshock) or the "Source Port" by NDS.
+
+Such engines allow modification of the engine's behaviour, as well as more complex modding support.
+
 ## Editing
 ### Object ID
 An object ID uniquely identifies an object in a level. When editing, the object ID `0` typically refers to "no object".
