@@ -7,6 +7,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 
 # Index
 ## Basic
+* [Help Resources](HelpResources) - List of external resources for further information
 * [Startup](Startup) - Starting the application
 * [User Interface](UserInterface) - Details on the user interface
 * [Project](Project) - Working with the list of mods and which one to edit
