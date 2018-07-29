@@ -25,4 +25,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
 * [Languages](Languages) - Details on internationalization in the editor & engine
 * [Glossary](Glossary) - A list of terms/phrases with their description
+
+## Meta
+* [Contributing Guidelines](Contributing) - Guidelines on contributing and style guide
 * [Documentation Contributors](DocContributors) - contributors to this documentation
