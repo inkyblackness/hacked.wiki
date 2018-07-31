@@ -42,9 +42,9 @@ Valleys are another form of Slope Tiles with 3 corners higher than the fourth. I
 
 ### Ridge
 Yet another form of Slope Tiles, Ridges have 1 corner higher than the other 3. In which direction/corner the highest point of a ridge lies is defined by their names:
-* `RdigeNorthWestToSouthWest`
+* `RidgeNorthWestToSouthWest`
 * `RidgeNorthEastToSouthWest`
 * `RidgeSouthEastToNorthWest`
 * `RidgeSouthWestToNorthEast`
 
-> On the editors tile map, green and red triangles symbolise the highest point of a slope. Green triangles symbolise the highest point of a slope on _Floor_ and red ones symbolise the highest point of a slope on _Ceiling_
+> On the editors tile map, green and red triangles in the corners symbolize sloped tiles. Green triangles indicate the highest point of a sloped _Floor_ and red ones indicate the lowest point of a sloped _Ceiling_.
