@@ -34,7 +34,7 @@ The Level Tiles Window allows changing the map by editing its tiles through modi
 * **Shadow View** - Show either _F_ or _C_ Light Shading on the tiles map
 * **Floor Light** - Set the Light Shading of the selected tiles _F_
 * **Ceiling Light** - Set the Light Shading of the selected tiles _C_
-* **Deconstructed** - ?
+* **Deconstructed** - The engine has special handling for such tiles and plays a dedicated set of music for these.
 * **Floor Hazard** - Set the _F-hazard_ of tiles as configured in [Level Control](https://github.com/inkyblackness/hacked/wiki/LevelControl)
 * **Ceiling Hazard** - Set the _C-hazard_ of tiles as configured in [Level Control](https://github.com/inkyblackness/hacked/wiki/LevelControl)
 
