@@ -15,7 +15,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 ## Content
 * [Archive](Archive) - The starting point for fan-missions
 * [Level Control](LevelControl) - Level selection and level-global properties
-* [Tile Map](TileMap) - Changing the map layout of levels
+* [Level Tiles](LevelTiles) - Changing the map layout of levels
 * [Level Objects](LevelObjects) - Changing level content
 * [Texts](Texts) - Simple texts
 * [Bitmaps](Bitmaps) - Simple bitmaps
@@ -24,6 +24,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 ## Details
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
 * [Languages](Languages) - Details on internationalization in the editor & engine
+* [Tile Types](TileTypes) - Details on the various tile types that can be modified with the editor
 * [Glossary](Glossary) - A list of terms/phrases with their description
 
 ## Meta
