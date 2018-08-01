@@ -1,4 +1,4 @@
-With the "[Archive](Archive)" window, you control which levels are available in the mod (fan-mission). The "Level Control" window allows to select the currently presented Level and modification of its **level-global properties** as listed here.
+With the "[Archive](https://github.com/inkyblackness/hacked/wiki/Archive)" window, you control which Levels are available in the mod (fan-mission). The "Level Control" window allows to select the currently presented Level and modification of its **level-global properties** as listed here. The "[Level Tiles](https://github.com/inkyblackness/hacked/wiki/LevelTiles)" Window then allows to modify a Levels individual tiles.
 
 
 ### Level-Global Properties
@@ -35,3 +35,14 @@ Each `Real World` Level of System Shock can have 8 Surveillance Objects (Cameras
 * **Surveillance Surrogate** - Set the **Object-ID** of the [Level Object](https://github.com/inkyblackness/hacked/wiki/LevelObjects) that serves as a surrogate of the chosen **Surveillance Object**. If the surrogate gets destroyed, then the camera will show a static screen instead of the **Picture Source** the specified **Surveillance Source** provides.
 
 > The Source objects **Fine** and **Rotation** defines the orientation and view direction of the **Surveillance Source**. Usually **Object Type**=`12/0/1: NULL TRIGGER` Traps are used for Source objects. The 3D-model of the **Object Type**=`7/5/4: CAMERA` rotation for example doesn't point into the direction it faces and is not usable as Source object.
+
+### Level-Global Hazard Properties
+Each `Real World` Level of System Shock can have up to 2 of 3 possible **Hazards** on specified tiles on the tile map. **Hazards** are set up with the following properties:
+* **Ceiling Hazard** - Default is `Off` and the possible **Ceiling Hazard** is `Radiation`
+* **Ceiling Hazard Level** - Allows to define the intensity of the `Radiation` hazard from `0 LBP` to `127.5 LBP`
+* **Floor Hazard** - Default is `Off` and the possible **Floor Hazard** can be either `Biohazard` or `Gravity`
+* **Floor Hazard Level** - depending on what _F-hazard_ is set, the Hazard Level property setting changes
+    * `Biohazard` - Allows to define the intensity from `0 LBP` to `127.5 LBP`
+	* `Gravity` - Allows to define the intensity in percent. Ranging from `0%`to unreasonable `6375%` as a rule of thumb: `50%` and `75` are less than `100%` of a tiles normal gravity. Everything above `100%` is more gravity than of a tiles normal gravity. It's advised not to use `25%` because it sometimes clues Hacker to the ground unable to move. `1000%` forcing Hacker into crouching position, `1250%` forces Hacker into crawling position.
+
+> **Object Type**=`5/1/6: ENVIRONMENTAL PROTECTION SUIT` protects Hacker against Hazards by various percentages. **Version**=`1` protects only against `Biohazard` , **Version**=`2` protects against `Biohazard` and `Radiation` and **Version**=`3` protects most against `Biohazard` and `Radiation` for big chunks of energy delta.
