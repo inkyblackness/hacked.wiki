@@ -25,6 +25,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
 * [Languages](Languages) - Details on internationalization in the editor & engine
 * [Tile Types](TileTypes) - Details on the various tile types that can be modified with the editor
+* [Object Classes](ObjectClasses) - Details on the Object Classes that can be placed with the editor
 * [Glossary](Glossary) - A list of terms/phrases with their description
 
 ## Meta
