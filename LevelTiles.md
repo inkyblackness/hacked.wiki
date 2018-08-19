@@ -1,4 +1,6 @@
-Levels in System Shock are made out of tile maps and the editor provides a two dimensional top-down view of this map as well as a window for modifying **Tile Properties** of each of the maps tiles. While a map can have up to 64x64 tiles of space, only 62x62 are actually usable. It is advised to leave the outer tiles of the map untouched.
+With the "[Level Control](https://github.com/inkyblackness/hacked/wiki/LevelControl)" window, you can select which level layout is displayed on the top-down view and what **level-global properties** are set for it. The level geometry itself can be edited in the here described "Level Tiles" Window:
+
+Levels in System Shock are made out of tile maps and the editor provides a two dimensional top-down view of this map as well as a window for modifying **Tile Properties** of each of the maps tiles. While a map can have up to 64x64 tiles of space, only 62x62 are actually usable. It is advised to leave the outer tiles of the map untouched. To insert level content into the tile-map, the "[Level Objects](https://github.com/inkyblackness/hacked/wiki/LevelObjects)" window is used.
 
 ![hacked-20180707](https://user-images.githubusercontent.com/1508944/42413754-23291dee-8227-11e8-8931-dd266d589d42.png)
 
