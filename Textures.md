@@ -13,6 +13,8 @@ To copy the text to the clipboard, or change such a text by pasting from the cli
 
 ### Properties
 These specify game-global behaviour.
+In order to be able to change these properties, the file `textprop.dat` must be available in the loaded mod. When starting with a mod from scratch, copy the `textprop.dat` from the main game into the mod directory before loading it in the editor.
+> Currently it is unknown whether and how the source-port variants handle modified texture property files.
 
 ### Bitmaps
 Textures have bitmaps in four different sizes ([mipmaps](https://en.wikipedia.org/wiki/Mipmap)): Large (128x128), Medium (64x64), Small (32x32), and Icon (16x16).
