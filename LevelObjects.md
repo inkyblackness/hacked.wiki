@@ -5,7 +5,7 @@ While the geometry of the level is defined by the tile map that can be modified 
 The upside-down view of the tile map also shows an icon for each object in the level. Level Objects can be placed and properties modified with the "Level Objects" window.
 
 ### Level Object Insertion / Deletion
-To add a new object to the level, select the [**Object Class**](https://github.com/inkyblackness/hacked/wiki/ObjectClasses) followed by its **Object Type** and do a single click of the [secondary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#secondary-mouse-button) (the right button by default) anywhere inside the tile. The object will then be placed at the position of the mouse cursor, roughly at the base floor level.
+To add a new object to the level, select the [**Object Class**](https://github.com/inkyblackness/hacked/wiki/ObjectClasses) followed by its **Object Type** and do a single click of the [secondary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#secondary-mouse-button) (the right button by default) anywhere inside the tile. The object will then be placed at the position of the mouse cursor, roughly at floor level.
 
 > By holding down `SHIFT` while clicking and pointing the `mouse cursor` to the sides or edges of a tile, the Level Object will be placed and automatically fixated on this tiles side or edge.
 
@@ -25,17 +25,13 @@ To view and modify the properties of one or more level objects with the "Level O
 ### Level Object Property Types
 When an object is selected, its **Property Types** can be displayed and modified in the "Level Objects" window. Each object got **Base-**, **Extra-**, and **Class Properties**. Clicking with the [primary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#primary-mouse-button) opens or collapses each **Property Types** display.
 * **Base Properties** - Properties that are the same for all objects. **Base Properties** allow to modify where in a tile an object is placed
-    * **Z** determines the height value of an object inside a tile
-	* **TileX** , **TileY** specify in which tile on the tile map the object is placed e.g. `T=30/22`
-	
-	* **FineX** , **FineY** specify where inside a tile on the tile map the object is placed:
-	    * **FineX**=`0` places the object to the west side, **FineX**=`128` in the middle and **FineX**=`255` to the east side of a tile
-		* **FineY**=`0` places the object to the south, **FineY**=`128` in the middle and **FineY**=`255` to the north side of a tile
-		
-	* **Rotation X** , **Rotation Y** and **Rotation Z** rotate the object in degree clockwise on the associated axis.
-	
-	* **Hitpoints** determines how much Healthpoints an object got with value `0` for indestructible and `1` (default) or higher for destructible
-	
+    * **Z** determines the height value of an object inside a tile. Keyboard shortcuts `V`, `F`, and `R` place all selected items on the floor, at eye-height, and at the ceiling, respectively.
+    * **TileX** , **TileY** specify in which tile on the tile map the object is placed e.g. `T=30/22`
+    * **FineX** , **FineY** specify where inside a tile on the tile map the object is placed:
+    * **FineX**=`0` places the object to the west side, **FineX**=`128` in the middle and **FineX**=`255` to the east side of a tile
+    * **FineY**=`0` places the object to the south, **FineY**=`128` in the middle and **FineY**=`255` to the north side of a tile
+    * **Rotation X** , **Rotation Y** and **Rotation Z** rotate the object in degree clockwise on the associated axis.
+    * **Hitpoints** determines how much Healthpoints an object got with value `0` for indestructible and `1` (default) or higher for destructible
 * **Extra Properties** - Depending on what **Object Type** is selected, this properties change according to the selected object
 
 * **Class Properties** - Depending on what **Object Type** is selected, this properties change according to the selected object
