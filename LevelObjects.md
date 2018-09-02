@@ -31,7 +31,7 @@ When an object is selected, its **Property Types** can be displayed and modified
     * **FineX**=`0` places the object to the west side, **FineX**=`128` in the middle and **FineX**=`255` to the east side of a tile
     * **FineY**=`0` places the object to the south, **FineY**=`128` in the middle and **FineY**=`255` to the north side of a tile
     * **Rotation X** , **Rotation Y** and **Rotation Z** rotate the object in degree clockwise on the associated axis.
-    * **Hitpoints** determines how much Healthpoints an object got with value `0` for indestructible and `1` (default) or higher for destructible
+    * **Hitpoints** determines how much Healthpoints an object got with value `0` for indestructible and `1` or higher for destructible. The initial value is taken from the object's default properties.
 * **Extra Properties** - Depending on what **Object Type** is selected, this properties change according to the selected object
 
 * **Class Properties** - Depending on what **Object Type** is selected, this properties change according to the selected object
