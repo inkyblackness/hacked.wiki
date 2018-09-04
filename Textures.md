@@ -18,3 +18,5 @@ In order to be able to change these properties, the file `textprop.dat` must be 
 
 ### Bitmaps
 Textures have bitmaps in four different sizes ([mipmaps](https://en.wikipedia.org/wiki/Mipmap)): Large (128x128), Medium (64x64), Small (32x32), and Icon (16x16).
+
+For importing, refer to [Import Processors](https://github.com/inkyblackness/hacked/wiki/ImportProcessors#images--bitmaps) for conversion rules.
