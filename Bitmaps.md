@@ -7,6 +7,6 @@ Some bitmaps may be localized and would require a replacement for each language.
 
 When exporting, these images are written as `.png` files with a palette and a transparency flag.
 
-When importing compatible files, the colors are matched to that of the game palette, and transparent pixels (those with an alpha value of 0) are mapped to palette index 0.
+For importing, refer to [Import Processors](https://github.com/inkyblackness/hacked/wiki/ImportProcessors#images--bitmaps) for conversion rules.
 
 "Clearing" a bitmap replaces it with a 1x1 transparent image. "Removing" a bitmap removes the entry from the mod.
