@@ -6,7 +6,7 @@ The game can handle up to 293 textures. The main game has 273 configured, and ev
 > There are a few textures that have properties, such as a name, yet no proper bitmaps (only a pink placeholder).
 
 ### Text Properties
-Texture Properties define what text is displayed in the game when interacting with them. Textures have a descriptive `NAME`text and a `use`text that is displayed. Usually textures end up being displayed: `NAME can't be used.` For some textures, `use`text is displayed of how to use them.
+Text Properties define what text is displayed in the game when interacting with the texture. Textures have a descriptive `NAME`text and a `use`text that is displayed. Usually textures end up being displayed: `NAME can't be used.` For some textures, `use`text is displayed of how to use them.
 > e.g. The ladder texture `172:ladder`, has use text `move into ladder while jumping`.
 
 * **Language** - Select the language for which you want to change the displayed text in the game (`Default`=English).
