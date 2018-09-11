@@ -26,7 +26,7 @@ These specify game-global behaviour.
   * `No` for not climbable.
 * **Transparency Control** - Defines how the transparent parts of a texture get used by the engine (color index 0 = transparency):
   * `Regular` - Color index 0 becomes black.
-  * `Space` - Color index 0 becomes the starfield. e.g. texture index _205:space_
+  * `Space` - All pixel data is ignored and displays only the space background. e.g. texture index _205:space_
   * `Space Background` - Color index 0 becomes the starfield. e.g. texture index _177:observation ceiling_
 * **Animation Group** - Sets the selected texture to be part of one of the 3 possible texture animation groups per level:
   * Value=`0` defines that the texture is not part of any texture animation group.
