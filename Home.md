@@ -21,6 +21,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 * [Bitmaps](Bitmaps) - Simple bitmaps
 * [Messages](ElectronicMessages) - Electronic messages (e-mail, logs, fragments)
 * [Textures](Textures) - Game textures, properties and bitmaps
+* [Game Objects](GameObjects) - Changing the game-global properties of objects
 
 ## Details
 * [Modding Support](ModdingSupport) - Description on how the editor expects resources of mods to be merged in an engine
