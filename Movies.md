@@ -13,6 +13,15 @@ One movie has three media channels: video, audio, and subtitles.
 
 > Even though intro is stored in three files, the subtitles are always stored for all three languages. This means, the German intro movie also contains the French subtitles for example.
 
+### Supported Formats
+
+The editor only supports the "high resolution" format of the cutscenes, as this is the most common format nowadays.
+
+There are three formats:
+* High resolution (600x300), used by the CD-ROM version and the Enhanced Edition
+* Mid resolution (320x150), used by the CD-ROM version as an option
+* Low resolution (320x200), used by the Floppy-Disk version
+
 ## Audio
 
 Audio is based on a mono, 8-bit uncompressed waveform with 22kHz sample rate.
