@@ -43,6 +43,7 @@ When importing a new scene, compression can take long (This can be even minutes)
 * Remove "noise" as much as possible. The graphics tool "gimp" has a function for animations to detect changes (Filters -> Animation -> Optimize (Difference)). This removes all static information from layers and leaves only the deltas. With that, you can have a look at changes and remove any "change" that does not contribute to any movement. Videos often contain some "film grain", which is the bane of this ancient compression algorithm.
 * Reduce the use of different colors as the last resort. It is more recommended to keep large static areas.
 * Redrawing large portions of the framebuffer lets the playback stutter. A scene-change is a complete redraw.
+* When creating the `.gif`, use a palette of 255 colours. The subtitles use the color of the last palette index, which the editor will overwrite. Should the imported file use 255 colors, then the use of the last index is matched to the next best color. The colour index 0 will be used as the background index with color black. 
 
 ### On framerates
 Animated GIF files store frames with 1/100th second timing resolution. The rate of the codec is more fine-grained and timing suffers a bit between the conversions. When exporting, the editor rounds to the next 10ms, yet with a scene of 100 frames, an error of 4 milliseconds already accumulates to 400.
