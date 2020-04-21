@@ -1,4 +1,4 @@
-The "Bitmaps" window allos view and replacement of single-bitmaps of the game.
+The "Bitmaps" window allows view and replacement of single-bitmaps of the game.
 
 ![hacked-20180723](https://user-images.githubusercontent.com/1508944/43097311-fefc8180-8ebb-11e8-8fa3-b925296a68c9.png)
 
