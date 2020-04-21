@@ -21,9 +21,11 @@ Import/Export is possible via `.wav` files.
 ## Subtitles
 
 Subtitles are available for three languages.
-Import/Export is possible via `.srt` files. Note that only timing and text itself is supported, nothing more.
+Import/Export is possible via `.srt` files. These are special-formatted text files. Note that only timing and text itself is supported, nothing more.
 
 > When timing subtitles, it is recommended to have one (perhaps two) subtitles per scene. Since subtitles are cleared upon scene change, avoid placing a subtitle immediately before a scene change happens. The editor will move a subtitle to the next scene automatically if it is set within 500 milliseconds before the change.
+
+While the editor exports end times for subtitle entries, these are ignored when importing.
 
 The color and placement for subtitles is currently hardcoded. A later editor version may support more fine-grained control.
 
@@ -56,3 +58,7 @@ To fix this, the editor allows to change the timing per scene with a slider. Thi
 The editor window will show a red "Size warning" label should the corresponding file need more than 16 megabytes. This is due to the internal limit of the engine about what can be stored in resource files. It is recommended to reduce the number of frames in your movie in this case.
 
 If you reach this limit, the video still will be played by the engine, though it does so by a "bug" and more by accident than intentionally. As long as all the current engines keep this behaviour, then you will be fine - a future patch might stop supporting such files though.
+
+## Total duration of a movie
+
+The movie lasts until the last media has finished. If audio takes longer, the last frame is displayed, frozen.
