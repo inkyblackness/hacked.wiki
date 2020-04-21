@@ -21,6 +21,7 @@ Ultimately, this editor is meant to support modding the game in any way the (com
 * [Bitmaps](Bitmaps) - Simple bitmaps
 * [Messages](ElectronicMessages) - Electronic messages (e-mail, logs, fragments)
 * [Textures](Textures) - Game textures, properties and bitmaps
+* [Movies](Movies) - Movies (Cutscenes)
 * [Game Objects](GameObjects) - Changing the game-global properties of objects
 
 ## Details
