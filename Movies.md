@@ -1,6 +1,6 @@
 The "Movies" window allows to view and change the movies (cutscenes) of the game.
 
-(screenshot will be added)
+![](https://user-images.githubusercontent.com/1508944/79948122-8a065e00-8473-11ea-9e9a-85e04995852c.png)
 
 The game supports three cutscenes:
 * Intro
