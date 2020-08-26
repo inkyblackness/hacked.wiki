@@ -21,7 +21,7 @@ You start with an empty directory to store the "new" files of the mod. This will
 
 To load a mod, use the folder that was used the first time. 
 
-See also [Recommended Project Layout](Recommended Project Layout)
+See also [Recommended Project Layout](RecommendedProjectLayout)
 
 ### Savegame editing
 
