@@ -34,7 +34,7 @@ In case of a new mission mod, this shows how the game would start up when select
 In case of savegame editing, this shows the current state and allows its modification.
 
 ### New Game State
-The classic engine does not support changing where (and how) the character starts for a new game. It is always on level 1, on tile 30:25, facing West, and with a first email in their pocket (amongst other things). The window shows all the defaults that are taken.
+The classic engine does not support changing where (and how) the character starts for a new game. It is always on level 1, on tile 30:22, facing West, and with a first email in their pocket (amongst other things). The window shows all the defaults that are taken.
 
 Only special engines allow to override this starting information. When working on a mission, the **Override** button allows to change these values.
 When the initial game state is overridden, a **Remove** button allows to use the engine defaults again.
