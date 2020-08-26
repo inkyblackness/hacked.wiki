@@ -5,7 +5,7 @@ It is also possible to add other (resource) mods to this list.
 
 The currently active mod is the one which allows modification, including addition and deletion.
 
-## Files whitelist
+## Files allowlist
 The editor only loads/saves files with their original names, as expected by the engine. The editor does not support free-form filenames.
 This is done to prevent side-effects of resources overriding each other if in different files (or backups).
 
