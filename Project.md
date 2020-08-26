@@ -1,7 +1,7 @@
 The "Project" window is the first window to work with when starting up. In this window, the currently active mod is controlled, as well as the list of static reference data.
 
 The static reference data can be seen as the backdrop to the currently active mod. This may typically be the vanilla resources of the original game, which contain all the textures, texts, and other media. This data can not be modified if loaded as static data.
-It is also possible to add other (resource) mods to this list.
+It is also possible to add other (resource) mods to this list, to see the combined effect of the various mods and the active mod.
 
 The currently active mod is the one which allows modification, including addition and deletion.
 
@@ -10,46 +10,34 @@ The editor only loads/saves files with their original names, as expected by the 
 This is done to prevent side-effects of resources overriding each other if in different files (or backups).
 
 ## Editing scenarios
-For the most part, there are two typical scenarios:
-* Load the original resource files as static data, and work on a dedicated mod.
-* Load the original resource files as the active mod
+### Mods (Fan Missions, Resource Changes, New Game+, ...)
+A typical editing scenario is as follows:
+* The active mod contains the data of the modification you want to work on, and
+* the static data list contains the original game data.
 
-> For the time being, you'll most likely work with the original resource files as the active mod. This is because proper modding support still has to be aligned between the modern engines and the editor. And it ensures full compatibility with the classic engines.
+> It is possible to load the "original" data (of older engines) as the active mod. This is even necessary to allow for running the mod in classic engines.
 
-### Dedicated mod
-In this scenario you most likely want to create only a fan-mission (or conversion), with a small selection of changed files.
+You start with an empty directory to store the "new" files of the mod. This will typically be the `archive.dat` file, and any text/audio resources of logs. You select this folder when saving for the first time.
 
-Here you have to start with an empty directory to store the "new" files in. This will typically be the `archive.dat` file and any text/audio resources of logs.
+To load a mod, use the folder that was used the first time. 
 
-Benefits of this variant:
-* The mod-folder will only contain the files of the resources you modify.
-* You don't touch the original files
+See also [Recommended Project Layout]
 
-Downsides of this variant:
-* Depending on what and how you change, this variant may require extra modding support by the engine. This is not available in the original variants.
+### Savegame editing
 
-> Despite this warning, for the general mod approach, this is the preferred one.
-> Because the modding support is only required in special cases. For the typical fan-mission, this does not apply.
+Since `v1.5.0`, the editor also allows to modify a savegame. In this case, one of the `savgamXX.dat` files needs to be loaded directly as a mod.
 
-In this variant, you will have to load the vanilla resources as static data, in order to reference textures and so forth.
+> Although the editor wants to load a directory for a mod, by using "Drag-and-Drop" while the "load" dialog is open allows to use a single savegame file.
 
-### Original resource files as the active mod
-In this scenario, you don't need any static data, you only load the resource folder of the game as the active mod.
 
-Benefits of this variant:
-* Any additionally referenced resource is in all the files - you are essentially changing the original files.
-* These modifications don't require any extra mod-support by the engine and are compatible even with the original version of DOS.
+## Loading original resources
 
-Downsides of this variant:
-* You have to know which files you have to distribute (beware not to distribute all of them, only those with modified content).
+There are different distribution packages, and depending on which you have, you need to load different files or folders.
+* "System Shock Enhanced Edition Source Port" - the newest release by NightDive Studios: In the installation directory, look for a `sshock.kpf` file (about 235MiB) - use this one. (This file is actually a `.zip` file and can be extracted locally to open the resources quicker.)
+* "System Shock Enhanced Edition" - the one before the source port. This one has a `data` folder in its installation directory. In case of Steam: `...\Steam\steamapps\common\SS1EE\res\data`
+* "System Shock" (original DOS version): resources may be split up between a `cdrom` and a `hd` folder. Add both, with the `cdrom` folder added first to the static list.
 
-## Loading vanilla resources
-
-For example, when working with the SS:EE edition from Steam, load the `data` folder, typically located here: `...\Steam\steamapps\common\SS1EE\res\data`
-
-> Note: If you want to work with the original (DOS) version, resources may be split up between a `cdrom` and a `hd` folder.
-> If they are to be used as static data, first use the `cdrom`, then add the `hd` in order to give the HD resources preference.
-> The editor can work with only one folder for the active mod. If you want to modify the vanilla resources here, copy all the resource files into one directory (which you'll load), and then separate them again when distributing.
+> The editor can work with only one folder for the active mod. If you want to modify the original resources of the DOS version, copy all the resource files into one directory (which you'll load), and then separate them again when distributing.
 
 ## Save state
 The title bar of the window shows when changes are pending to be saved.
