@@ -7,7 +7,8 @@ This is a list of tile types that can be changed on a levels tile map to create 
 By default, all 64x64 tiles of a level (except `Level 1`) are solid and Hacker can't walk inside it. Outer tiles of a Levels tile map should stay solid to avoid glitches and crashes.
 
 ### Open
-By default, the only open tile after clearing a levels tile map is created on `Level 1` at `T=30/22` and is the tile in which a new game begins. Hacker can walk in the open space these tiles create.
+By default, the only open tile after clearing a levels tile map is created on `Level 1` at `T=30/22` and is the tile in which a new default game begins (The starting position can be overriden in special engines. See [New Game State](Archive#new-game-state)).
+Hacker can walk in the open space these tiles create.
 
 ### Diagonal Open
 Diagonal Open are triangular half open / half solid tiles. Which half is open is defined by the last direction of their names:
