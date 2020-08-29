@@ -33,6 +33,8 @@ The **Remove** button removes the level from the archive. Removed levels can not
 In case of a new mission mod, this shows how the game would start up when selecting `New Game`. Properties can only be modified if they are "overridden".
 In case of savegame editing, this shows the current state and allows its modification.
 
+![HackEd-GameState](https://user-images.githubusercontent.com/1508944/91641481-f77b5a00-ea24-11ea-8c58-f73ed4d87ae2.png)
+
 ### New Game State
 The classic engine does not support changing where (and how) the character starts for a new game. It is always on level 1, on tile 30:22, facing West, and with a first email in their pocket (amongst other things). The window shows all the defaults that are taken.
 
