@@ -47,3 +47,8 @@ When a mod-location has been determined (either by loading a mod, or manually sa
 You can see a timer going down for the last three seconds in the title bar.
 
 > You can collapse the window by `double-clicking` with the [primary mouse cursor](https://github.com/inkyblackness/hacked/wiki/Glossary#primary-mouse-button) on the title bar, to show only the title bar with this save state. `Double-click` again to restore the window.
+
+## Restore editor on load
+The editor saves the current settings upon exit, and restores then upon startup. The files are stored under the user's settings directory (For MS Windows, that's `%APPDATA%`) in a folder named `InkyBlackness/HackEd`.
+
+> Should anything go wrong with the settings, close the editor, delete all the files in this directory, and restart the editor. This restores it to an initial state.
