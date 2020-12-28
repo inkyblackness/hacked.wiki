@@ -51,4 +51,6 @@ You can see a timer going down for the last three seconds in the title bar.
 ## Restore editor on load
 The editor saves the current settings upon exit, and restores then upon startup. The files are stored under the user's settings directory (For MS Windows, that's `%APPDATA%`) in a folder named `InkyBlackness/HackEd`.
 
-> Should anything go wrong with the settings, close the editor, delete all the files in this directory, and restart the editor. This restores it to an initial state.
+If the current project is stored as a dedicated `.hacked-project` file (a text file in `JSON` format), then the central settings store only a reference to this file. As long as the project has not been saved as a dedicated file, the settings are held as a "temporary" project in the central file.
+
+> Should anything go wrong with the settings, close the editor, delete all the files in the central directory, and restart the editor. This restores it to an initial state.
