@@ -46,10 +46,15 @@ When the initial game state is overridden, a **Remove** button allows to use the
 ### Variables
 Next to the defaults mentioned above, a big default set is also that of the game variables (boolean and integer), which can be used by conditions for example.
 
-This view allows to select which "context" you want to apply.
-While the "Citadel" mission has the most defaults, the "Engine" still has a few variables already in use. The **Reset** button will reset all the variables according to the selected context.
+Variables are described per project. They have a basis, which is selectable (the "context"). While the "Citadel" mission has the most defaults, the "Engine" still has a few variables already in use. Beyond that you can override the descriptions of any variable by opening the context menu of the specific variable through a single click of the [secondary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#secondary-mouse-button) (the right button by default).
 
-> Note that not all variables have been mapped out. While for the engine all have been determined, mission "Citadel" may still have several variables marked as `(unknown)`.
+Some variables are "hardcoded" by the engine. Their reset value cannot be changed. It is better to leave such variables alone, in general.
+
+To remove all the overrides in one go, use the **Remove all overrides** button.
+
+The **Reset All** button will reset all the variables according to the selected context. To reset a single variable, use the dedicated menu item of the context menu.
+
+> Note that not all variables have been mapped out. While for the engine all have been determined, mission "Citadel" may still have several variables marked as `(unknown)`. Pull-requests are happily accepted for [ss-specs](https://github.com/inkyblackness/ss-specs/blob/master/archives/gameVariables.md).
 
 #### Random/Reactor variables
 The two integer variables 31 and 32 have special handling:
