@@ -9,6 +9,7 @@ This page describes how a mod should ideally be structured in the file system an
     svgaintr.res
     svgeintr.res
   mod.as
+  fancy-intro.hacked-project
 ```
 The resource files are stored in a sub-folder. The name of this sub-folder should be semi-unique. For example, use some abbreviation of the name of the mod.
 While the script in `mod.as` allows to use "any" name, by sticking to the original file names you can directly load the `fi-data` folder as the mod in the editor, without the need to rename all the files all the time. It is also necessary to put them into a separated directory, as together with the sub-folder name, they have a "unique" filename when loading them. Otherwise the engine would think you are referring to the original files.
@@ -61,7 +62,7 @@ void LoadMission(void)
 
 ## Distribution package
 
-Create a `.zip` file of the entire mod/mission folder, and add a `README.txt` to the root of the file. Example:
+Create a `.zip` file of the mod/mission folder (excluding the `.hacked-project` file), and add a `README.txt` to the root of the archive file. Example:
 ```
 fancy-intro-v1.0.0.zip:
 
