@@ -14,6 +14,8 @@ This page describes how a mod should ideally be structured in the file system an
 The resource files are stored in a sub-folder. The name of this sub-folder should be semi-unique. For example, use some abbreviation of the name of the mod.
 While the script in `mod.as` allows to use "any" name, by sticking to the original file names you can directly load the `fi-data` folder as the mod in the editor, without the need to rename all the files all the time. It is also necessary to put them into a separated directory, as together with the sub-folder name, they have a "unique" filename when loading them. Otherwise the engine would think you are referring to the original files.
 
+> This setup allows for keeping all the information, including the `.hacked-project` file under version control. Note that with a nested resource folder, the project file stores a relative path, making the package transferrable between computers.
+
 `mod.as` would look like this:
 ```
 ...
