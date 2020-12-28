@@ -48,6 +48,8 @@ Next to the defaults mentioned above, a big default set is also that of the game
 
 Variables are described per project. They have a basis, which is selectable (the "context"). While the "Citadel" mission has the most defaults, the "Engine" still has a few variables already in use. Beyond that you can override the descriptions of any variable by opening the context menu of the specific variable through a single click of the [secondary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#secondary-mouse-button) (the right button by default).
 
+The names of variables will be shown in the respective selection slider in object properties.
+
 Some variables are "hardcoded" by the engine. Their reset value cannot be changed. It is better to leave such variables alone, in general.
 
 To remove all the overrides in one go, use the **Remove all overrides** button.
