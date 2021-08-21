@@ -5,13 +5,13 @@ While the geometry of the level is defined by the tile map that can be modified 
 The upside-down view of the tile map also shows an icon for each object in the level. Level Objects can be placed and properties modified with the "Level Objects" window.
 
 ### Level Object Insertion / Deletion
-To add a new object to the level, select the [**Object Class**](https://github.com/inkyblackness/hacked/wiki/ObjectClasses) followed by its **Object Type** and do a single click of the [secondary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#secondary-mouse-button) (the right button by default) anywhere inside the tile. The object will then be placed at the position of the mouse cursor, roughly at floor level.
+To add a new object to the level, select the [**Object Class**](https://github.com/inkyblackness/hacked/wiki/ObjectClasses) followed by its **Object Type** and open the context menu in the map anywhere inside a tile. Open the context menu with a single click of the [secondary mouse button](https://github.com/inkyblackness/hacked/wiki/Glossary#secondary-mouse-button) (the right button by default). The object will then be placed at the position of the mouse cursor, roughly at floor level. You can also do a `CTRL` + secondary mouse button click to skip the context menu.
 
-> By holding down `SHIFT` while clicking and pointing the `mouse cursor` to the sides or edges of a tile, the Level Object will be placed and automatically fixated on this tiles side or edge.
+> By holding down `SHIFT+CTRL` while clicking and pointing the `mouse cursor` to the sides or edges of a tile, the Level Object will be placed and automatically fixed on this tiles side or edge.
 
 > Be sure to watch out for the level-specific limits on objects. The class selection also shows how many objects of the class are in the level / possible.
 
-To remove an object, have at least one selected and click the `Delete` button in the "Level Objects" window.
+To remove an object, have at least one selected and click the `Delete` button in the "Level Objects" window, or use the corresponding context menu entry.
 
 ### Level Object Selection
 To view and modify the properties of one or more level objects with the "Level Objects" window, the following selection operations are possible:
